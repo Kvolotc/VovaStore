@@ -7,7 +7,7 @@ public enum Role implements GrantedAuthority {
 	ADMIN("ADMIN"),
 	USER("USER");
 	
-	private Role(final String role) {
+	Role(final String role) {
 		this.role = role;
 	}
 

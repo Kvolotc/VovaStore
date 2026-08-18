@@ -12,7 +12,7 @@ import store.persistence.entity.enums.typeEnum.ForkType;
 
 @Embeddable
 public class Snubber  {
-	
+	//fafasfasf
 	@Enumerated(EnumType.STRING)
 	@Column(name = "brand_snubber")
 	private ForkBrand brandSnubber;
